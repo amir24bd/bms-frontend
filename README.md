@@ -11,8 +11,11 @@
 # 5. pip install djangorestframework-simplejwt
 # 6. pip install django-cors-headers
 
-### I have used React and bootstrap 5 in the frontend of my project. After installing the apps mentioned below, you just need to run them. Please run the backend code and frontend code together.
+### I have used React and bootstrap 5 in the frontend of my project. After installing the apps mentioned below, you just need to run it. Please run the backend code and frontend code together.
 
 ## Frontend have installed
 # 1. npx create-react-app bms-frontend
 # 2. npm install axios react-router-dom bootstrap
+
+
+## Screenshots images have been added in frontend codes's repository.
